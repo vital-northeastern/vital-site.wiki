@@ -20,7 +20,7 @@ After about a minute, the process will finish and you'll know it is done when yo
 
 ![https://i.imgur.com/HMnNCdH.jpg](https://i.imgur.com/HMnNCdH.jpg)
 
-- ** If for some reason the build was not successful and you receive error messages, it's likely you made a change that was not allowed (ie: removed something you weren't supposed to) in the CMS. The error message may says something like "cannot query field `____` of page `_______`". Use this to add back in that component. If you redeploy the site and still cannot fix the error, please contact us and we'll look over it.*
+-  _If for some reason the build was not successful and you receive error messages, it's likely you made a change that was not allowed (ie: removed something you weren't supposed to) in the CMS. The error message may says something like "cannot query field `____` of page `_______`". Use this to add back in that component. If you redeploy the site and still cannot fix the error, please contact us and we'll look over it._
 
 You can scroll up and click one of the preview links to see the updated site. You can also just go to your website domain and check it out there too
 
