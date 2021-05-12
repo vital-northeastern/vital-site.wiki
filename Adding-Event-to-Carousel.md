@@ -1,10 +1,10 @@
 1. Navigate to the `What's Happening` content
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b52da148-3a13-45c3-bf71-418fe14be0ab/Screen_Shot_2021-05-12_at_11.13.25_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b52da148-3a13-45c3-bf71-418fe14be0ab/Screen_Shot_2021-05-12_at_11.13.25_AM.png)
+    ![whatshappening](https://i.imgur.com/i56CftZ.png)
 
 2. Find the `Carousel Items` section
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0969c53b-0f70-4cb9-9de9-0c58a0c1f206/Screen_Shot_2021-05-12_at_11.13.44_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0969c53b-0f70-4cb9-9de9-0c58a0c1f206/Screen_Shot_2021-05-12_at_11.13.44_AM.png)
+    ![carousel items](https://i.imgur.com/auTSqrr.png)
 
 3. Press the add content button to add a new or existing slide
 
