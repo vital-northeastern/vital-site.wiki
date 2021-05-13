@@ -12,7 +12,6 @@ As you guys mentioned, your eboard structure is changing and you'd like to exhib
 
 3. Simply fill out the information for this team member.
 - Make sure the picture you add has a square ratio.
-- The email field is not needed
 - When inputting the major, make sure to write "Major: {major}" instead of just "{major}".
 - In order for the "CONNECT" link to show, you must add a LinkedIn URL. Make sure the URL does not have any spaces at the end
 - The biography field is for the hover.
