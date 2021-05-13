@@ -9,5 +9,5 @@ We explain the process of each step below in more detail in separate pages in th
 
 ***Notes***:
 
-- Contentful is Content Management System (CMS) and is how we store all the information/data/text/photos for the website. This is where you'll go if you need to make any changes to the content of the site
+- Contentful is a Content Management System (CMS) and is how we store all the information/data/text/photos for the website. This is where you'll go if you need to make any changes to the content of the site
 - Netlify is a web hosting service that uses Git to connect to Github. We store the code for the site on Github and Netlify uses this code to build the actual site. It also holds things like the domain, security, etc. This is where you go after you make a change a in Contentful and need to update the live site as well as to manage domain stuff.
