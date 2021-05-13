@@ -56,4 +56,6 @@ Same steps as adding a member but just click on that team member's box in the "T
 
 ![https://i.imgur.com/d1MGC8C.jpg](https://i.imgur.com/d1MGC8C.jpg)
 
+## [Redeploy the site on Netlify](Publish-Changes-to-the-Website-(Netlify-Redeploy)) after you finish publishing your changes
+
 ## *The three processes above are the same for advisors*
