@@ -15,3 +15,5 @@ Unfortunately there is no option to automatically update the featured Instagram 
 4. Publish your changes!
 
 ![https://i.imgur.com/LRFxZZJ.jpeg](https://i.imgur.com/LRFxZZJ.jpeg)
+
+5. **[Redeploy the site on Netlify](Publish-Changes-to-the-Website-(Netlify-Redeploy)) after you finish publishing your changes**
