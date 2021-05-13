@@ -20,4 +20,4 @@ Unfortunately there is no option to automatically update the Slack links on the 
 
 ![https://i.imgur.com/45gt0Jm.jpeg](https://i.imgur.com/45gt0Jm.jpeg)
 
-4. [Redeploy the site on Netlify](Publish-Changes-to-the-Website-(Netlify-Redeploy)) after you finish publishing your changes
+4. **[Redeploy the site on Netlify](Publish-Changes-to-the-Website-(Netlify-Redeploy)) after you finish publishing your changes**
