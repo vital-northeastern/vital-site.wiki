@@ -8,7 +8,7 @@ As we mentioned before though, you cannot add completely new sections as this re
 - Get Involved: Position Cards
 - Club Programming: Speakers
 
-**Do NOT delete or remove a section that is not part of a repeatable component above.** In other words, do not delete the "Coffee Chats" section of the "Club Programming" page. Rather, replace the content if you find that you don't do coffee chats anymore
+**Do NOT delete or remove a section that is not part of a repeatable component above.** In other words, do not delete the "Coffee Chats" section of the "Club Programming" page. Rather, replace the content if you find that you don't do coffee chats anymore. Do NOT leave any fields blank unless we tell you you can
 
 Below are step-by-step processes for 1) Updating current content and 2) Adding/removing a repeatable component
 
