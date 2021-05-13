@@ -14,4 +14,4 @@
 
 The order of the carousel items in the `Carousel Items` section will be the same as the order on your website. To change the order drag the items up or down from the slider on the left of the item. 
 
-NOTE: The carousel has a minimum of 3 slides, if you go under this minimum a placeholder will be added in place of each missing item. The placeholder text can also be changed from the `What's Happening` content page. See `default carousel item title` `default carousel item description` and `default carousel placeholder`
+NOTE: The carousel has a minimum of 3 slides, if you go under this minimum a placeholder will be added in place of each missing item. The placeholder text can also be changed from the `What's Happening` content page. See `default carousel item title` `default carousel item description` and `default carousel placeholder. The code will break if you have 0 carousel items though so make sure you have at least one entry in Contentful
