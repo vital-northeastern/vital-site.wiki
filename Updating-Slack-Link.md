@@ -19,3 +19,5 @@ Unfortunately there is no option to automatically update the Slack links on the 
 3. **"Slack"**: This is for the Slack logo in the footer. Repeat the process above but change the "Link" input
 
 ![https://i.imgur.com/45gt0Jm.jpeg](https://i.imgur.com/45gt0Jm.jpeg)
+
+4. [Redeploy the site on Netlify](Publish-Changes-to-the-Website-(Netlify-Redeploy)) after you finish publishing your changes
